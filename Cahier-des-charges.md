@@ -93,16 +93,16 @@
 ### Risques techniques
 - Défaillance matérielle du serveur Proxmox ou du stockage de sauvegarde
 - Solutions de mitigation des risques techniques
-* Prévoir un matériel de remplacement ou des pièces de rechange en cas de défaillance
-* Mettre en place une procédure de maintenance préventive pour vérifier régulièrement l'état du matériel
-* Prévoir des contrats de support avec les fournisseurs pour assurer la réparation ou le remplacement du matériel défectueux
+* * Prévoir un matériel de remplacement ou des pièces de rechange en cas de défaillance
+* * Mettre en place une procédure de maintenance préventive pour vérifier régulièrement l'état du matériel
+* * Prévoir des contrats de support avec les fournisseurs pour assurer la réparation ou le remplacement du matériel défectueux
 
 ### Risques liés à la sécurité
 - Intrusion ou accès non autorisé aux VM ou aux données de sauvegarde
 - Vulnérabilités logicielles non corrigées
 - Erreurs humaines pouvant compromettre la sécurité
 
-### 9.3. Solutions de mitigation des risques liés à la sécurité
+### Solutions de mitigation des risques liés à la sécurité
 - Mettre en place des mécanismes de sécurité robustes (pare-feu, authentification à deux facteurs, chiffrement des données, etc.)
 - Assurer une veille sur les vulnérabilités et appliquer rapidement les correctifs nécessaires
 - Sensibiliser et former les utilisateurs et les administrateurs aux bonnes pratiques de sécurité
