@@ -1,9 +1,9 @@
 # Mise en place d'un Proxmox avec sauvegarde de VM et gestion des comptes utilisateurs :
 
 ## 1. Objectifs
-1.1. Mettre en place une infrastructure Proxmox pour la gestion des machines virtuelles (VM)
-1.2. Permettre aux utilisateurs de créer et gérer des VM avec des droits limités
-1.3. Assurer la sauvegarde des VM créées par les utilisateurs
+- 1.1. Mettre en place une infrastructure Proxmox pour la gestion des machines virtuelles (VM)
+- 1.2. Permettre aux utilisateurs de créer et gérer des VM avec des droits limités
+- 1.3. Assurer la sauvegarde des VM créées par les utilisateurs
 
 ## 2. Infrastructure
 2.1. Serveur Proxmox
