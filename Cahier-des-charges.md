@@ -12,10 +12,10 @@
 - Stockage: minimum 1 To
 - Système d'exploitation: Proxmox VE (dernière version stable)
 
-### 2.2. Stockage pour les sauvegardes
-- 2.2.1. NAS ou serveur de stockage dédié
-- 2.2.2. Capacité minimale de stockage: 2 To
-- 2.2.3. Support des protocoles NFS, SMB/CIFS ou iSCSI pour les sauvegardes
+### Stockage pour les sauvegardes
+- NAS ou serveur de stockage dédié
+- Capacité minimale de stockage: 2 To
+- Support des protocoles NFS, SMB/CIFS ou iSCSI pour les sauvegardes
     
 ## Configuration Proxmox
 ### 3.1. Création et configuration des comptes utilisateurs
