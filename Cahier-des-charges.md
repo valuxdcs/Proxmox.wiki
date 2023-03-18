@@ -34,68 +34,68 @@
 - Configuration des VLAN et des réseaux virtuels pour les VM
     
 ## Documentation et formation
-### 4.1. Documentation pour les administrateurs
-- 4.1.1. Installation et configuration du serveur Proxmox
-- 4.1.2. Gestion des comptes utilisateurs et des groupes
-- 4.1.3. Procédures de sauvegarde et de restauration des VM
+### Documentation pour les administrateurs
+- Installation et configuration du serveur Proxmox
+- Gestion des comptes utilisateurs et des groupes
+- Procédures de sauvegarde et de restauration des VM
     
-### 4.2. Documentation pour les utilisateurs
-- 4.2.1. Présentation de l'interface Proxmox
-- 4.2.2. Création, gestion et utilisation des VM
-- 4.2.3. Procédures pour la demande de restauration d'une VM en cas de besoin
+### Documentation pour les utilisateurs
+- Présentation de l'interface Proxmox
+- Création, gestion et utilisation des VM
+- Procédures pour la demande de restauration d'une VM en cas de besoin
     
 ## Livrables
-- 5.1. Infrastructure Proxmox installée et configurée
-- 5.2. Comptes utilisateurs et groupes configurés avec droits limités pour la gestion des VM
-- 5.3. Système de sauvegarde des VM en place et opérationnel
+- Infrastructure Proxmox installée et configurée
+- Comptes utilisateurs et groupes configurés avec droits limités pour la gestion des VM
+- Système de sauvegarde des VM en place et opérationnel
 
 ## Tests et validation
-### 6.1. Tests de performance
-- 6.1.1. Vérification du bon fonctionnement de l'infrastructure Proxmox et des ressources allouées
-- 6.1.2. Tests de charge pour simuler plusieurs utilisateurs créant et utilisant des VM simultanément
-- 6.1.3. Tests de montée en charge pour évaluer la capacité d'expansion de l'infrastructure
+### Tests de performance
+- Vérification du bon fonctionnement de l'infrastructure Proxmox et des ressources allouées
+- Tests de charge pour simuler plusieurs utilisateurs créant et utilisant des VM simultanément
+- Tests de montée en charge pour évaluer la capacité d'expansion de l'infrastructure
 
-### 6.2. Tests de sécurité
-- 6.2.1. Vérification de la sécurité des comptes utilisateurs et des groupes
-- 6.2.2. Tests d'intrusion pour évaluer la robustesse de l'infrastructure face aux attaques potentielles
-- 6.2.3. Mise en place d'un pare-feu et vérification de sa configuration
+### Tests de sécurité
+- Vérification de la sécurité des comptes utilisateurs et des groupes
+- Tests d'intrusion pour évaluer la robustesse de l'infrastructure face aux attaques potentielles
+- Mise en place d'un pare-feu et vérification de sa configuration
 
-### 6.3. Tests de sauvegarde et de restauration
-- 6.3.1. Vérification du bon fonctionnement des sauvegardes planifiées pour les VM
-- 6.3.2. Tests de restauration de VM à partir des sauvegardes réalisées
-- 6.3.3. Tests de restauration en cas de défaillance du serveur Proxmox
+### Tests de sauvegarde et de restauration
+- Vérification du bon fonctionnement des sauvegardes planifiées pour les VM
+- Tests de restauration de VM à partir des sauvegardes réalisées
+- Tests de restauration en cas de défaillance du serveur Proxmox
 
 ## Maintenance et support
-### 7.1. Mise en place d'un plan de maintenance
-- 7.1.1. Mises à jour régulières du serveur Proxmox et des VM
-- 7.1.2. Contrôle périodique de l'état des sauvegardes et du stockage
-- 7.1.3. Surveillance de la performance et de la disponibilité de l'infrastructure
+### Mise en place d'un plan de maintenance
+- Mises à jour régulières du serveur Proxmox et des VM
+- Contrôle périodique de l'état des sauvegardes et du stockage
+- Surveillance de la performance et de la disponibilité de l'infrastructure
 
-### 7.2. Support technique
-- 7.2.1. Mise en place d'un point de contact pour les demandes d'assistance des utilisateurs
-- 7.2.2. Formation des techniciens pour assurer le support et la maintenance de l'infrastructure Proxmox
-- 7.2.3. Établissement d'un accord de niveau de service (SLA) pour les temps de réponse et de résolution des incidents
+### Support technique
+- Mise en place d'un point de contact pour les demandes d'assistance des utilisateurs
+- Formation des techniciens pour assurer le support et la maintenance de l'infrastructure Proxmox
+- Établissement d'un accord de niveau de service (SLA) pour les temps de réponse et de résolution des incidents
 
 ## Calendrier et budget
-### 8.1. Calendrier
-- 8.1.1. Phase de planification et de conception : X semaines
-- 8.1.2. Phase d'installation et de configuration : X semaines
-- 8.1.3. Phase de tests et de validation : X semaines
-- 8.1.4. Phase de documentation et de formation : X semaines
+### Calendrier
+- Phase de planification et de conception : X semaines
+- Phase d'installation et de configuration : X semaines
+- Phase de tests et de validation : X semaines
+- Phase de documentation et de formation : X semaines
 
-### 8.2. Budget
-- 8.2.1. Coût du matériel (serveur Proxmox, stockage pour les sauvegardes) : X euros
-- 8.2.2. Coût des licences et des logiciels (Proxmox VE, outils de sauvegarde) : X euros
-- 8.2.3. Coût des ressources humaines (administrateurs, techniciens, formateurs) : X euros
-- 8.2.4. Coût de maintenance et de support : X euros par an
+### Budget
+- Coût du matériel (serveur Proxmox, stockage pour les sauvegardes) : X euros
+- Coût des licences et des logiciels (Proxmox VE, outils de sauvegarde) : X euros
+- Coût des ressources humaines (administrateurs, techniciens, formateurs) : X euros
+- Coût de maintenance et de support : X euros par an
 
 ## Risques et mitigation
 ### 9.1. Risques techniques
 - 9.1.1. Défaillance matérielle du serveur Proxmox ou du stockage de sauvegarde
 - 9.1.2. Solutions de mitigation des risques techniques
-- 9.1.2.1. Prévoir un matériel de remplacement ou des pièces de rechange en cas de défaillance
-- 9.1.2.2. Mettre en place une procédure de maintenance préventive pour vérifier régulièrement l'état du matériel
-- 9.1.2.3. Prévoir des contrats de support avec les fournisseurs pour assurer la réparation ou le remplacement du matériel défectueux
+- > Prévoir un matériel de remplacement ou des pièces de rechange en cas de défaillance
+- > Mettre en place une procédure de maintenance préventive pour vérifier régulièrement l'état du matériel
+- > Prévoir des contrats de support avec les fournisseurs pour assurer la réparation ou le remplacement du matériel défectueux
 
 ### 9.2. Risques liés à la sécurité
 - 9.2.1. Intrusion ou accès non autorisé aux VM ou aux données de sauvegarde
