@@ -17,20 +17,21 @@
 - Capacité minimale de stockage: 2 To
 - Support des protocoles NFS, SMB/CIFS ou iSCSI pour les sauvegardes
     
+
 ## Configuration Proxmox
-### 3.1. Création et configuration des comptes utilisateurs
-- 3.1.1. Création de groupes avec droits limités pour la gestion des VM
-- 3.1.2. Attribution de ces groupes aux comptes utilisateurs
-- 3.1.3. Limitation de l'accès aux ressources (CPU, RAM, stockage) pour chaque utilisateur ou groupe
+### Création et configuration des comptes utilisateurs
+- Création de groupes avec droits limités pour la gestion des VM
+- Attribution de ces groupes aux comptes utilisateurs
+- Limitation de l'accès aux ressources (CPU, RAM, stockage) pour chaque utilisateur ou groupe
     
-### 3.2. Configuration de la sauvegarde des VM
-- 3.2.1. Connexion et configuration du stockage pour les sauvegardes
-- 3.2.2. Mise en place d'une planification de sauvegarde pour les VM créées par les utilisateurs (quotidienne, hebdomadaire, etc.)
-- 3.2.3. Configuration des options de sauvegarde : mode de compression, chiffrement, etc.
+### Configuration de la sauvegarde des VM
+- Connexion et configuration du stockage pour les sauvegardes
+- Mise en place d'une planification de sauvegarde pour les VM créées par les utilisateurs (quotidienne, hebdomadaire, etc.)
+- Configuration des options de sauvegarde : mode de compression, chiffrement, etc.
     
-### 3.3. Configuration réseau
-- 3.3.1. Configuration des interfaces réseau du serveur Proxmox
-- 3.3.2. Configuration des VLAN et des réseaux virtuels pour les VM
+### Configuration réseau
+- Configuration des interfaces réseau du serveur Proxmox
+- Configuration des VLAN et des réseaux virtuels pour les VM
     
 ## Documentation et formation
 ### 4.1. Documentation pour les administrateurs
