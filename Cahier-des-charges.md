@@ -90,32 +90,32 @@
 - Coût de maintenance et de support : X euros par an
 
 ## Risques et mitigation
-### 9.1. Risques techniques
-- 9.1.1. Défaillance matérielle du serveur Proxmox ou du stockage de sauvegarde
-- 9.1.2. Solutions de mitigation des risques techniques
-- > Prévoir un matériel de remplacement ou des pièces de rechange en cas de défaillance
-- > Mettre en place une procédure de maintenance préventive pour vérifier régulièrement l'état du matériel
-- > Prévoir des contrats de support avec les fournisseurs pour assurer la réparation ou le remplacement du matériel défectueux
+### Risques techniques
+- Défaillance matérielle du serveur Proxmox ou du stockage de sauvegarde
+- Solutions de mitigation des risques techniques
+> Prévoir un matériel de remplacement ou des pièces de rechange en cas de défaillance
+> Mettre en place une procédure de maintenance préventive pour vérifier régulièrement l'état du matériel
+> Prévoir des contrats de support avec les fournisseurs pour assurer la réparation ou le remplacement du matériel défectueux
 
-### 9.2. Risques liés à la sécurité
-- 9.2.1. Intrusion ou accès non autorisé aux VM ou aux données de sauvegarde
-- 9.2.2. Vulnérabilités logicielles non corrigées
-- 9.2.3. Erreurs humaines pouvant compromettre la sécurité
+### Risques liés à la sécurité
+- Intrusion ou accès non autorisé aux VM ou aux données de sauvegarde
+- Vulnérabilités logicielles non corrigées
+- Erreurs humaines pouvant compromettre la sécurité
 
 ### 9.3. Solutions de mitigation des risques liés à la sécurité
-- 9.3.1. Mettre en place des mécanismes de sécurité robustes (pare-feu, authentification à deux facteurs, chiffrement des données, etc.)
-- 9.3.2. Assurer une veille sur les vulnérabilités et appliquer rapidement les correctifs nécessaires
-- 9.3.3. Sensibiliser et former les utilisateurs et les administrateurs aux bonnes pratiques de sécurité
+- Mettre en place des mécanismes de sécurité robustes (pare-feu, authentification à deux facteurs, chiffrement des données, etc.)
+- Assurer une veille sur les vulnérabilités et appliquer rapidement les correctifs nécessaires
+- Sensibiliser et former les utilisateurs et les administrateurs aux bonnes pratiques de sécurité
 
-### 9.4. Risques liés à la performance et à la disponibilité
-- 9.4.1. Insuffisance des ressources pour répondre à la demande des utilisateurs
-- 9.4.2. Indisponibilité prolongée de l'infrastructure Proxmox en cas de panne
-- 9.4.3. Problèmes de performance impactant la qualité de service
+### Risques liés à la performance et à la disponibilité
+- Insuffisance des ressources pour répondre à la demande des utilisateurs
+- Indisponibilité prolongée de l'infrastructure Proxmox en cas de panne
+- Problèmes de performance impactant la qualité de service
 
-### 9.5. Solutions de mitigation des risques liés à la performance et à la disponibilité
-- 9.5.1. Surveiller et ajuster les ressources en fonction de la demande et des besoins des utilisateurs
-- 9.5.2. Mettre en place des mécanismes de redondance et de reprise après sinistre (disponibilité des VM sur plusieurs serveurs, par exemple)
-- 9.5.3. Monitorer la performance de l'infrastructure et résoudre rapidement les problèmes identifiés
+### Solutions de mitigation des risques liés à la performance et à la disponibilité
+- Surveiller et ajuster les ressources en fonction de la demande et des besoins des utilisateurs
+- Mettre en place des mécanismes de redondance et de reprise après sinistre (disponibilité des VM sur plusieurs serveurs, par exemple)
+- Monitorer la performance de l'infrastructure et résoudre rapidement les problèmes identifiés
 
 ## Conclusion
 Ce cahier des charges présente les étapes clés pour la mise en place d'une infrastructure Proxmox permettant aux utilisateurs de créer et gérer des VM avec des droits limités, tout en assurant la sauvegarde des VM créées. Les aspects techniques, organisationnels et budgétaires ont été abordés, ainsi que la gestion des risques. La réussite du projet repose sur une planification rigoureuse, une exécution minutieuse et un suivi régulier des performances et de la sécurité.
