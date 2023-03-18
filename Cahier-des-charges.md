@@ -1,11 +1,11 @@
 # Mise en place d'un Proxmox avec sauvegarde de VM et gestion des comptes utilisateurs :
 
-## 1. Objectifs
+## Objectifs
 - 1.1. Mettre en place une infrastructure Proxmox pour la gestion des machines virtuelles (VM)
 - 1.2. Permettre aux utilisateurs de créer et gérer des VM avec des droits limités
 - 1.3. Assurer la sauvegarde des VM créées par les utilisateurs
 
-## 2. Infrastructure
+## Infrastructure
 - 2.1. Serveur Proxmox
 - 2.1.1. Processeur: minimum 4 cœurs
 - 2.1.2. RAM: minimum 32 Go
@@ -17,7 +17,7 @@
 - 2.2.2. Capacité minimale de stockage: 2 To
 - 2.2.3. Support des protocoles NFS, SMB/CIFS ou iSCSI pour les sauvegardes
     
-## 3. Configuration Proxmox
+## Configuration Proxmox
 ### 3.1. Création et configuration des comptes utilisateurs
 - 3.1.1. Création de groupes avec droits limités pour la gestion des VM
 - 3.1.2. Attribution de ces groupes aux comptes utilisateurs
@@ -32,7 +32,7 @@
 - 3.3.1. Configuration des interfaces réseau du serveur Proxmox
 - 3.3.2. Configuration des VLAN et des réseaux virtuels pour les VM
     
-## 4. Documentation et formation
+## Documentation et formation
 ### 4.1. Documentation pour les administrateurs
 - 4.1.1. Installation et configuration du serveur Proxmox
 - 4.1.2. Gestion des comptes utilisateurs et des groupes
@@ -43,12 +43,12 @@
 - 4.2.2. Création, gestion et utilisation des VM
 - 4.2.3. Procédures pour la demande de restauration d'une VM en cas de besoin
     
-## 5. Livrables
+## Livrables
 - 5.1. Infrastructure Proxmox installée et configurée
 - 5.2. Comptes utilisateurs et groupes configurés avec droits limités pour la gestion des VM
 - 5.3. Système de sauvegarde des VM en place et opérationnel
 
-## 6. Tests et validation
+## Tests et validation
 ### 6.1. Tests de performance
 - 6.1.1. Vérification du bon fonctionnement de l'infrastructure Proxmox et des ressources allouées
 - 6.1.2. Tests de charge pour simuler plusieurs utilisateurs créant et utilisant des VM simultanément
@@ -64,7 +64,7 @@
 - 6.3.2. Tests de restauration de VM à partir des sauvegardes réalisées
 - 6.3.3. Tests de restauration en cas de défaillance du serveur Proxmox
 
-## 7. Maintenance et support
+## Maintenance et support
 ### 7.1. Mise en place d'un plan de maintenance
 - 7.1.1. Mises à jour régulières du serveur Proxmox et des VM
 - 7.1.2. Contrôle périodique de l'état des sauvegardes et du stockage
@@ -75,7 +75,7 @@
 - 7.2.2. Formation des techniciens pour assurer le support et la maintenance de l'infrastructure Proxmox
 - 7.2.3. Établissement d'un accord de niveau de service (SLA) pour les temps de réponse et de résolution des incidents
 
-## 8. Calendrier et budget
+## Calendrier et budget
 ### 8.1. Calendrier
 - 8.1.1. Phase de planification et de conception : X semaines
 - 8.1.2. Phase d'installation et de configuration : X semaines
@@ -88,7 +88,7 @@
 - 8.2.3. Coût des ressources humaines (administrateurs, techniciens, formateurs) : X euros
 - 8.2.4. Coût de maintenance et de support : X euros par an
 
-## 9. Risques et mitigation
+## Risques et mitigation
 ### 9.1. Risques techniques
 - 9.1.1. Défaillance matérielle du serveur Proxmox ou du stockage de sauvegarde
 - 9.1.2. Solutions de mitigation des risques techniques
