@@ -1,4 +1,5 @@
 - Proxmox VE Documentation officielle : https://pve.proxmox.com/wiki/Main_Page
+- Proxmox VE Documentation PVE ADMIN : https://pve.proxmox.com/pve-docs/pve-admin-guide.html
 - Proxmox VE Forums : https://forum.proxmox.com/
 - Guide de sauvegarde et de restauration de Proxmox : https://pve.proxmox.com/wiki/Backup_and_Restore
 - Configuration de Proxmox VE avec un NAS : https://www.serverlab.ca/tutorials/virtualization/how-to-configure-proxmox-ve-to-use-a-network-attached-storage-nas/
