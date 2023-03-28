@@ -1,1 +1,5 @@
 Pour intégrer votre serveur Proxmox avec Active Directory (AD) sur un serveur Windows Server 2022, les étapes sont :
+* Installer les paquets nécessaires :
+Connectez-vous à votre serveur Proxmox via SSH ou la console et exécutez les commandes suivantes pour installer les paquets requis :
+`apt-get update
+apt-get install -y realmd sssd sssd-tools adcli krb5-user packagekit`
