@@ -5,3 +5,8 @@ Connectez-vous à votre serveur Proxmox via SSH ou la console et exécutez les c
 apt-get update
 apt-get install -y realmd sssd sssd-tools adcli krb5-user packagekit
 ```
+Rejoindre le domaine Active Directory :
+Exécutez la commande suivante pour rejoindre le serveur Proxmox au domaine AD. Remplacez `example.com` par le nom de votre domaine et `admin@EXAMPLE.COM` par un compte administrateur du domaine :
+```
+realm join --user=admin@EXAMPLE.COM example.com
+```
