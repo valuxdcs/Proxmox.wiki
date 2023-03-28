@@ -18,3 +18,11 @@ Ouvrez le fichier de configuration SSSD avec un éditeur de texte, par exemple `
 ```
 nano /etc/sssd/sssd.conf
 ```
+Ajoutez ou modifiez les lignes suivantes pour activer l'authentification par mot de passe et définir les paramètres de recherche :
+```
+use_fully_qualified_names = False
+fallback_homedir = /home/%u
+access_provider = simple
+simple_allow_groups = groupe_autorise@example.com
+```
+Assurez-vous de remplacer `groupe_autorise@example.com` par le groupe AD que vous souhaitez autoriser à accéder à Proxmox. Enregistrez le fichier et quittez l'éditeur.
