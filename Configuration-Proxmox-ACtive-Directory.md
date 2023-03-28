@@ -32,3 +32,19 @@ Exécutez la commande suivante pour redémarrer SSSD et appliquer les modificati
 ```
 systemctl restart sssd
 ```
+1. Configurer PAM :
+Pour utiliser l'authentification AD avec Proxmox, il est nécessaire de configurer PAM (Pluggable Authentication Modules). Ouvrez le fichier de configuration PAM de Proxmox avec un éditeur de texte, par exemple **`nano`** :
+
+```
+nano /etc/pam.d/proxmox
+```
+
+Ajoutez les lignes suivantes en haut du fichier :
+
+```
+auth sufficient pam_sss.so
+account sufficient pam_sss.so
+session sufficient pam_sss.so
+```
+
+Enregistrez le fichier et quittez l'éditeur.
