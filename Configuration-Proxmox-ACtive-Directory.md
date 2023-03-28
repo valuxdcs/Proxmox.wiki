@@ -25,7 +25,7 @@ fallback_homedir = /home/%u
 access_provider = simple
 simple_allow_groups = groupe_autorise@example.com
 ```
-Assurez-vous de remplacer `**groupe_autorise@example.com**` par le groupe AD que vous souhaitez autoriser à accéder à Proxmox. Enregistrez le fichier et quittez l'éditeur.
+Assurez-vous de remplacer **`groupe_autorise@example.com`** par le groupe AD que vous souhaitez autoriser à accéder à Proxmox. Enregistrez le fichier et quittez l'éditeur.
 
 * Redémarrer SSSD :
 Exécutez la commande suivante pour redémarrer SSSD et appliquer les modifications :
