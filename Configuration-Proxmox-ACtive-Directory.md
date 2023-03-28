@@ -48,3 +48,21 @@ session sufficient pam_sss.so
 ```
 
 Enregistrez le fichier et quittez l'éditeur.
+
+* Configurer l'authentification AD dans l'interface Web de Proxmox :
+Connectez-vous à l'interface Web de Proxmox et suivez ces étapes pour ajouter un nouvel annuaire Active Directory comme méthode d'authentification :
+- Allez dans "Datacenter" > "Authentication".
+- Cliquez sur "Add" > "Active Directory".
+- Entrez un ID de serveur unique, par exemple "AD".
+- Saisissez le nom de domaine, par exemple "[example.com](http://example.com/)".
+- Saisissez le nom d'utilisateur et le mot de passe d'un compte AD qui a les autorisations nécessaires pour parcourir l'annuaire.
+- Cliquez sur "Add" pour enregistrer les paramètres.
+
+* Ajouter des permissions aux utilisateurs ou groupes AD dans Proxmox :
+- Dans l'interface Web de Proxmox, allez dans "Datacenter" > "Permissions".
+- Cliquez sur "Add" > "Group Permission" pour ajouter des permissions à un groupe AD, ou sur "Add" > "User Permission" pour ajouter des permissions à un utilisateur AD spécifique.
+- Dans la fenêtre qui s'ouvre, choisissez le groupe ou l'utilisateur concerné dans le champ "User" ou "Group". Assurez-vous de sélectionner le bon type d'objet (utilisateur ou groupe) et le bon annuaire (par exemple, "AD").
+- Sélectionnez le chemin d'accès (par exemple, "/", "/pool1", ou "/node/node1") pour déterminer à quel niveau les permissions s'appliquent.
+- Dans le champ "Role", choisissez un rôle (par exemple, "Administrator", "NoAccess", "PVEAuditor" ou "PVEVMAdmin") qui détermine les actions autorisées pour l'utilisateur ou le groupe.
+- Cliquez sur "Add" pour enregistrer les paramètres.
+
