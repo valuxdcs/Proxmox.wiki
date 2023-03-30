@@ -1,6 +1,6 @@
 Welcome to the Proxmox wiki!
 
-# Presentation
+### Presentation
 Implementation of a shared virtualisation infrastructure with an ESX/ESXi hypervisor for the students of the Ynov Sophia campus as IaaS (Infrastructure as a Service).
 
 * ESX/ESXI/Hypervisor
@@ -13,12 +13,12 @@ Implementation of a shared virtualisation infrastructure with an ESX/ESXi hyperv
 * Disaster recovery plan
 * Request for implementation in the server rack set up by the campus
 
-# Expected Model
+### Expected Model
 * ESX/Backup Mockup
 * Demo user account creation
 * Demo creation of virtual machine
 
-# Possible Technical Ideas
+### Possible Technical Ideas
 * VMware ESXi
 * Proxmox
 * Hyper-V
