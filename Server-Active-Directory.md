@@ -1,18 +1,18 @@
 Pour créer un domaine sur Windows Server 2019, il faut installer et configurer Active Directory Domain Services (AD DS). Voici les étapes :
 
 ### Installer le rôle AD DS :
-* On ouvre le **`Gestionnaire de serveur`** (`Server Manager`) en cliquant sur l'icône en bas à gauche de l'écran.
-* On clique sur **`Gérer`** dans le coin supérieur droit et on sélectionne **`Ajouter des rôles et fonctionnalités`** (`Add Roles and Features`).
+* On ouvre le **`Gestionnaire de serveur`** (Server Manager) en cliquant sur l'icône en bas à gauche de l'écran.
+* On clique sur **`Gérer`** dans le coin supérieur droit et on sélectionne **`Ajouter des rôles et fonctionnalités`** (Add Roles and Features).
 * On clique sur **`Suivant`** (Next) dans l'Assistant **`Ajout de rôles et fonctionnalités`** jusqu'à ce qu'on atteigne la page **`Sélection du rôle serveur`** (Select server role).
-* On coche la case **`Services de domaine Active Directory`** (`Active Directory Domain Services`). Une fenêtre contextuelle apparaîtra pour nous informer des fonctionnalités supplémentaires qui seront installées. On Clique sur **`Ajouter des fonctionnalités`** (Add Features), puis sur **`Suivant`** (Next).
-* On clique sur "Suivant`** jusqu'à ce qu'on atteigne la page **`Confirmation`** (`Confirmation`). On clique sur **`Installer`** (`Install`) pour commencer l'installation du rôle AD DS. L'installation peut prendre quelques minutes.
-* Une fois l'installation terminée, on clique sur **`Fermer`** (`Close`).
+* On coche la case **`Services de domaine Active Directory`** (Active Directory Domain Services). Une fenêtre contextuelle apparaîtra pour nous informer des fonctionnalités supplémentaires qui seront installées. On Clique sur **`Ajouter des fonctionnalités`** (Add Features), puis sur **`Suivant`** (Next).
+* On clique sur "Suivant`** jusqu'à ce qu'on atteigne la page **`Confirmation`** (`Confirmation`). On clique sur **`Installer`** (Install) pour commencer l'installation du rôle AD DS. L'installation peut prendre quelques minutes.
+* Une fois l'installation terminée, on clique sur **`Fermer`** (Close).
 
 ### Promouvoir le serveur en contrôleur de domaine :
-* Dans le **`Gestionnaire de serveur`** (`Server Manager`), un message indiquant que la configuration post-déploiement est requise apparaîtra. On clique sur le lien **`Promouvoir ce serveur en contrôleur de domaine`** (`Promote this server to a domain controller`).
+* Dans le **`Gestionnaire de serveur`** (Server Manager), un message indiquant que la configuration post-déploiement est requise apparaîtra. On clique sur le lien **`Promouvoir ce serveur en contrôleur de domaine`** (Promote this server to a domain controller).
 * Dans l'Assistant **`Configuration du contrôleur de domaine Active Directory`**, on sélectionne **`Ajouter une nouvelle forêt`** (Add a new forest) et on saisis le nom de domaine complet (FQDN) de notre nouveau domaine (par exemple, "example.com").
 * On clique sur **`Suivant`** (Next). On est invité à choisir le niveau fonctionnel de la forêt et du domaine. On sélectionne les niveaux fonctionnels appropriés (par exemple, "Windows Server 2019") et on définis un mot de passe pour le mode de restauration des services d'annuaire (DSRM).
-* On clique sur **`Suivant`** jusqu'à ce qu'on atteigne la page **`Options DNS`** (`DNS Options`). Si des avertissements apparaissent concernant la délégation DNS, on peut les ignorer si vous créez un nouveau domaine dans une nouvelle forêt.
+* On clique sur **`Suivant`** jusqu'à ce qu'on atteigne la page **`Options DNS`** (DNS Options). Si des avertissements apparaissent concernant la délégation DNS, on peut les ignorer si vous créez un nouveau domaine dans une nouvelle forêt.
 
 * On clique sur "Suivant" (Next). Sur la page "Chemins AD DS" (AD DS Paths), on peut laisser les chemins par défaut ou les personnaliser en fonction de nos besoins. On clique ensuite sur "Suivant" (Next).
 * Sur la page "Révision des options" (Review Options), vérifiez vos choix et cliquez sur "Suivant" (Next).
