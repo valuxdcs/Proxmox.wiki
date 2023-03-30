@@ -6,13 +6,13 @@ Implementation of a shared virtualisation infrastructure with an ESX/ESXi hyperv
 * ESX/ESXI/Hypervisor
 * Installation of a Windows Server 2022
 * Creation of an Active Directory:
-   Creation of an administrator account
+   Creation of an administrator account/
    Management of accounts that can use the LAB set up
 * Management of resource usage limits by student or student group
 * Data redundancy (if storage allows)
 * Backup solution:
-   Define backup policy 
-   Number of versions
+   Define backup policy/
+   Number of versions/
    Deployment and configuration of backup agents and tools
 * Disaster recovery plan
 * Request for implementation in the server rack set up by the campus
