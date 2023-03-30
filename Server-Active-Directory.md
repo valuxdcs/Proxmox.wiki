@@ -5,7 +5,7 @@ Pour créer un domaine sur Windows Server 2019, il faut installer et configurer 
 * On clique sur **`Gérer`** dans le coin supérieur droit et on sélectionne **`Ajouter des rôles et fonctionnalités`** (Add Roles and Features).
 * On clique sur **`Suivant`** (Next) dans l'Assistant **`Ajout de rôles et fonctionnalités`** jusqu'à ce qu'on atteigne la page **`Sélection du rôle serveur`** (Select server role).
 * On coche la case **`Services de domaine Active Directory`** (Active Directory Domain Services). Une fenêtre contextuelle apparaîtra pour nous informer des fonctionnalités supplémentaires qui seront installées. On Clique sur **`Ajouter des fonctionnalités`** (Add Features), puis sur **`Suivant`** (Next).
-* On clique sur **`Suivant`** jusqu'à ce qu'on atteigne la page **`Confirmation`** (`Confirmation`). On clique sur **`Installer`** (Install) pour commencer l'installation du rôle AD DS. L'installation peut prendre quelques minutes.
+* On clique sur **`Suivant`** (Next) jusqu'à ce qu'on atteigne la page **`Confirmation`** (Confirmation). On clique sur **`Installer`** (Install) pour commencer l'installation du rôle AD DS. L'installation peut prendre quelques minutes.
 * Une fois l'installation terminée, on clique sur **`Fermer`** (Close).
 
 ### Promouvoir le serveur en contrôleur de domaine :
