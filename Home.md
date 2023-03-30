@@ -1,4 +1,4 @@
-This wiki is for a school project
+This wiki is for a school project.
 
 ## Presentation
 Implementation of a shared virtualisation infrastructure with an ESX/ESXi hypervisor for the students of the Ynov Sophia campus as IaaS (Infrastructure as a Service).
