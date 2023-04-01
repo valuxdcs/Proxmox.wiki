@@ -36,4 +36,4 @@ Pour créer un domaine sur Windows Server 2019, il faut installer et configurer 
 
 ### Configurer le serveur DNS:
 
-* On ouvre la console **`Gestionnaire DNS" (DNS Manager) en appuyant sur les touches Win+R, en tapant **`dnsmgmt.msc`** et en appuyant
+* On ouvre la console **`Gestionnaire DNS`** (DNS Manager) en appuyant sur les touches Win+R, en tapant **`dnsmgmt.msc`** et en appuyant
