@@ -22,10 +22,10 @@ Pour créer un domaine sur Windows Server 2019, il faut installer et configurer 
 * On ouvre le **`Gestionnaire de serveur`** (Server Manager) et on s'assure que le rôle **`Services de domaine Active Directory`** (Active Directory Domain Services) est installé et opérationnel.
 * Pour gérer les utilisateurs, les ordinateurs, les groupes et autres objets du domaine, on ouvre **`Utilisateurs et ordinateurs Active Directory`** (Active Directory Users and Computers) en appuyant sur les touches Win+R, en tapant **`dsa.msc`** et en appuyant sur **`Entrée`** (Enter). Dans la console **`Utilisateurs et ordinateurs Active Directory`**, on doit voir notre nouveau domaine et les unités d'organisation (OU) par défaut.
 
-### Configurer le serveur DNS :
+## Configurer le serveur DNS :
 * Si l'on souhaite utiliser le serveur Windows en tant que serveur DNS pour notre réseau, on doit configurer les paramètres DNS sur les clients et les autres serveurs de notre réseau pour pointer vers l'adresse IP de ce serveur.
 
-## Installer le rôle DNS:
+### Installer le rôle DNS:
 
 * On ouvre le **`Gestionnaire de serveur`** (Server Manager) en cliquant sur l'icône en bas à gauche de l'écran.
 * On clique sur **`Gérer`** dans le coin supérieur droit et sélectionne **`Ajouter des rôles et fonctionnalités`** (Add Roles and Features).
@@ -46,7 +46,7 @@ Pour créer un domaine sur Windows Server 2019, il faut installer et configurer 
 * On clique sur **`Suivant`** (Next) et on choisit si on souhaite autoriser les mises à jour dynamiques sécurisées (recommandé pour les domaines Active Directory) ou non.
 * On clique sur **`Suivant`** (Next), on vérifie nos choix, puis on clique sur **`Terminer`** (Finish) pour créer la zone.
 
-## Configurer les enregistrements DNS :
+### Configurer les enregistrements DNS :
 
 * Dans la console **`Gestionnaire DNS`** (DNS Manager), on développe **`Zones de recherche directe`** (Forward Lookup Zones) et on clique sur le nom de domaine qu'on vient de créer.
 * On fait un clic droit dans la zone d'enregistrements et on sélectionne **`Nouvel hôte (A ou AAAA)...`** (New Host (A or AAAA)...) pour ajouter des enregistrements A (IPv4) ou AAAA (IPv6) pour les hôtes de notre réseau.
@@ -54,13 +54,13 @@ Pour créer un domaine sur Windows Server 2019, il faut installer et configurer 
 * On répète cette étape pour tous les hôtes de notre réseau qu'on souhaite résoudre via DNS.
 * Si nécessaire, on ajoute d'autres types d'enregistrements DNS (par exemple, enregistrements MX pour les serveurs de messagerie) en utilisant des options similaires dans le menu contextuel.
 
-## Configurer les zones de recherche inversée (Reverse Lookup Zones) (facultatif) :
+###  Configurer les zones de recherche inversée (Reverse Lookup Zones) (facultatif) :
 
 * Dans la console **`Gestionnaire DNS`** (DNS Manager), on fait un clic droit sur **`Zones de recherche inversée`** (Reverse Lookup Zones) et on sélectionne **`Nouvelle zone...`** (New Zone...) pour lancer l'Assistant **`Nouvelle zone`** (New Zone Wizard).
 * On suit les étapes de l'assistant pour créer une zone de recherche inversée correspondant à notre plage d'adresses IP (par exemple, **`192.168.x.x`** pour une plage d'adresses IPv4).
 * Une fois la zone de recherche inversée créée, on peut ajouter des enregistrements PTR (pointer) pour les hôtes de notre réseau en faisant un clic droit dans la zone d'enregistrements et en sélectionnant **`Nouvel enregistrement PTR...`** (New PTR Record...).
 
-## Configurer les clients pour utiliser le serveur DNS :
+### Configurer les clients pour utiliser le serveur DNS :
 
 * Sur les clients et les autres serveurs de votre réseau, modifiez les paramètres DNS pour pointer vers l'adresse IP de votre serveur Windows Server 2022 configuré en tant que serveur DNS.
 Après avoir suivi ces étapes, notre serveur DNS sur Windows Server 2022 devrait être opérationnel et capable de résoudre les noms d'hôte en adresses IP pour les hôtes de notre réseau.
