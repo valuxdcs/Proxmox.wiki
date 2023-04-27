@@ -51,3 +51,67 @@ Connectez-vous en utilisant les informations d'identification administrateur que
 Ajoutez des hôtes, des réseaux et des domaines de stockage pour commencer à créer et gérer des machines virtuelles à l'aide d'oVirt.
 
 **Note :** Cette installation d'oVirt fonctionnera à l'intérieur d'une machine virtuelle dans Proxmox et peut ne pas offrir les meilleures performances. Pour un déploiement en production, il est préférable de choisir un serveur dédié pour oVirt.
+
+
+
+<br>
+<br>
+<br>
+
+
+
+# Manager les ressources du serveur
+Pour manager l'utilisation des ressources du serveur via oVirt voici les étapes : 
+
+# Définition des quotas pour les utilisateurs dans oVirt
+
+Dans oVirt, vous pouvez définir des quotas pour l'utilisation de la RAM, du CPU et du stockage pour chaque utilisateur. Les quotas sont définis au niveau des data centers, et chaque utilisateur peut être associé à un ou plusieurs quotas.
+
+## 1. Accédez à l'interface utilisateur Web oVirt
+
+Connectez-vous à l'interface utilisateur Web oVirt en utilisant les informations d'identification administrateur.
+
+## 2. Sélectionnez l'onglet Data Centers
+
+Sélectionnez l'onglet `Data Centers` dans le menu de navigation principal.
+
+## 3. Cliquez sur le data center
+
+Cliquez sur le data center pour lequel vous souhaitez définir des quotas.
+
+## 4. Sélectionnez l'onglet Quotas
+
+Dans le panneau de détails du data center, sélectionnez l'onglet `Quotas`.
+
+## 5. Créez un nouveau quota
+
+Cliquez sur `New` pour créer un nouveau quota.
+
+## 6. Configurez les paramètres du quota
+
+Dans la fenêtre `New Quota`, fournissez les informations suivantes :
+   - `Name`: Entrez un nom pour le quota.
+   - `Description`: Entrez une description pour le quota (facultatif).
+   - `Cluster Resources`: Définissez les limites pour la RAM et le CPU en pourcentage ou en unités spécifiques.
+     - `Memory`: Entrez la limite de RAM pour le quota. Par exemple, pour une limite de 12 Go, entrez `12 GB`.
+     - `vCPU`: Entrez la limite de CPU pour le quota. Par exemple, pour une limite de 3 CPU, entrez `3`.
+   - `Storage Resources`: Définissez les limites pour le stockage.
+     - Sélectionnez le domaine de stockage pour lequel vous souhaitez définir une limite, puis cliquez sur `Edit`.
+     - Dans la fenêtre `Edit Storage Limit`, définissez la limite de stockage pour le quota. Par exemple, pour une limite de 100 Go, entrez `100 GB`.
+     - Cliquez sur `OK`.
+
+Cliquez sur `OK` pour créer le quota.
+
+## 7. Associez un utilisateur au quota
+
+Pour associer un utilisateur au quota, accédez à l'onglet `Users` dans le menu de navigation principal.
+
+Sélectionnez l'utilisateur pour lequel vous souhaitez définir le quota.
+
+Dans le panneau de détails de l'utilisateur, sélectionnez l'onglet `Quota`.
+
+Cliquez sur `Add` pour associer le quota à l'utilisateur.
+
+Dans la fenêtre `Add Quota`, sélectionnez le quota que vous avez créé précédemment et cliquez sur `OK`.
+
+Répétez ces étapes pour chaque utilisateur pour lequel vous souhaitez définir des quotas. Les quotas définis s'appliqueront aux nouvelles machines virtuelles créées par les utilisateurs ainsi qu'aux machines virtuelles existantes.
