@@ -8,7 +8,7 @@
 ## Infrastructure
 ### Serveur Proxmox
 - Processeur: minimum 4 cœurs
-- RAM: minimum 64 Go (2 vm par élèves de l'infra B3)
+- RAM: minimum 80 Go (2 vm 6g chacune par élèves de l'infra B3)
 - Stockage: minimum 1 To
 - Système d'exploitation: Proxmox VE (dernière version stable)
 
