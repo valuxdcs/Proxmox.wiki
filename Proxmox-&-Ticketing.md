@@ -69,7 +69,7 @@ Zammad nécessite certains paquets pour fonctionner correctement. Installez les 
 `sudo apt install wget apt-transport-https`
 
 3. Importation de la clé GPG et ajout du dépôt Zammad
-Pour installer Zammad, vous devez d'abord importer la clé GPG du dépôt Zammad et ajouter le dépôt Zammad à votre système. Exécutez les commandes suivantes pour effectuer ces opérations :
+Pour installer Zammad, vous devez d'abord importer la clé GPG du dépôt Zammad et ajouter le dépôt Zammad à votre système. Exécutez les commandes suivantes pour effectuer ces opérations :<br>
 `wget -qO- https://dl.packager.io/srv/zammad/zammad/key | sudo apt-key add -`
 `sudo wget -O /etc/apt/sources.list.d/zammad.list https://dl.packager.io/srv/zammad/zammad/stable/installer/ubuntu/20.04.repo`
 
