@@ -60,12 +60,12 @@
 
 ## Étapes d'installation
 1. Mise à jour du système
-Mettez à jour votre système avec les derniers paquets et correctifs de sécurité en exécutant les commandes suivantes :
+Mettez à jour votre système avec les derniers paquets et correctifs de sécurité en exécutant les commandes suivantes :<br>
 `sudo apt update`
 `sudo apt upgrade`
 
 2. Installation des dépendances
-Zammad nécessite certains paquets pour fonctionner correctement. Installez les dépendances requises en exécutant la commande suivante :
+Zammad nécessite certains paquets pour fonctionner correctement. Installez les dépendances requises en exécutant la commande suivante :<br>
 `sudo apt install wget apt-transport-https`
 
 3. Importation de la clé GPG et ajout du dépôt Zammad
@@ -74,17 +74,17 @@ Pour installer Zammad, vous devez d'abord importer la clé GPG du dépôt Zammad
 `sudo wget -O /etc/apt/sources.list.d/zammad.list https://dl.packager.io/srv/zammad/zammad/stable/installer/ubuntu/20.04.repo`
 
 4. Installation de Zammad
-Mettez à jour la liste des paquets et installez Zammad en exécutant les commandes suivantes :
+Mettez à jour la liste des paquets et installez Zammad en exécutant les commandes suivantes :<br>
 `sudo apt update`
 `sudo apt install zammad`
 
 5. Configuration de Nginx
-Zammad utilise Nginx comme serveur Web. Vous devez configurer Nginx pour utiliser votre nom de domaine. Éditez le fichier de configuration Nginx pour Zammad :
+Zammad utilise Nginx comme serveur Web. Vous devez configurer Nginx pour utiliser votre nom de domaine. Éditez le fichier de configuration Nginx pour Zammad :<br>
 `sudo nano /etc/nginx/sites-enabled/zammad.conf`
 
 Remplacez server_name _; par server_name your-domain.com;, où your-domain.com est le nom de domaine que vous avez configuré pour pointer vers votre serveur.
 
-Redémarrez Nginx pour appliquer les modifications :
+Redémarrez Nginx pour appliquer les modifications :<br>
 `sudo systemctl restart nginx`
 
 6. Configuration initiale de Zammad
