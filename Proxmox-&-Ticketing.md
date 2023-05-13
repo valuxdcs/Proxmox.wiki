@@ -53,8 +53,42 @@
 
 
 
-# Installation plateforme de Ticketing
+# Installation plateforme de Ticketing Zammad
+## Prérequis
+1. Un serveur Ubuntu 20.04 LTS.
+2. Un nom de domaine pointant vers l'adresse IP de votre serveur.
 
+## Étapes d'installation
+1. Mise à jour du système
+Mettez à jour votre système avec les derniers paquets et correctifs de sécurité en exécutant les commandes suivantes :
+`sudo apt update`
+`sudo apt upgrade`
+
+2. Installation des dépendances
+Zammad nécessite certains paquets pour fonctionner correctement. Installez les dépendances requises en exécutant la commande suivante :
+`sudo apt install wget apt-transport-https`
+
+3. Importation de la clé GPG et ajout du dépôt Zammad
+Pour installer Zammad, vous devez d'abord importer la clé GPG du dépôt Zammad et ajouter le dépôt Zammad à votre système. Exécutez les commandes suivantes pour effectuer ces opérations :
+`wget -qO- https://dl.packager.io/srv/zammad/zammad/key | sudo apt-key add -`
+`sudo wget -O /etc/apt/sources.list.d/zammad.list https://dl.packager.io/srv/zammad/zammad/stable/installer/ubuntu/20.04.repo`
+
+4. Installation de Zammad
+Mettez à jour la liste des paquets et installez Zammad en exécutant les commandes suivantes :
+`sudo apt update`
+`sudo apt install zammad`
+
+5. Configuration de Nginx
+Zammad utilise Nginx comme serveur Web. Vous devez configurer Nginx pour utiliser votre nom de domaine. Éditez le fichier de configuration Nginx pour Zammad :
+`sudo nano /etc/nginx/sites-enabled/zammad.conf`
+
+Remplacez server_name _; par server_name your-domain.com;, où your-domain.com est le nom de domaine que vous avez configuré pour pointer vers votre serveur.
+
+Redémarrez Nginx pour appliquer les modifications :
+`sudo systemctl restart nginx`
+
+6. Configuration initiale de Zammad
+Ouvrez votre navigateur et accédez à l'URL de votre serveur Zammad (par exemple, https://your-domain.com). Suivez les instructions de configuration initiale pour configurer Zammad selon vos besoins.
 
 # Configuration Ticketing
 
