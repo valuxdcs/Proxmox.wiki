@@ -1,7 +1,56 @@
-# Installation Proxmox
+# Installation de Proxmox VE sur un serveur HP ProLiant DL360 G6
 
+## Table des matières
 
-# Configuration Proxmox
+- [Prérequis](#prérequis)
+- [Téléchargement de l'ISO de Proxmox VE](#téléchargement-de-liso-de-proxmox-ve)
+- [Création d'une clé USB amorçable](#création-dune-clé-usb-amorçable)
+- [Configuration du BIOS du serveur](#configuration-du-bios-du-serveur)
+- [Installation de Proxmox VE](#installation-de-proxmox-ve)
+- [Configuration initiale de Proxmox VE](#configuration-initiale-de-proxmox-ve)
+
+## Prérequis
+
+- Un serveur HP ProLiant DL360 G6 avec au moins 8 Go de RAM et un processeur compatible avec la virtualisation
+- Une clé USB d'au moins 8 Go
+- Un ordinateur avec un accès Internet pour télécharger l'ISO de Proxmox VE et créer la clé USB bootable
+
+## Téléchargement de l'ISO de Proxmox VE
+
+1. Accédez au site officiel de Proxmox : https://www.proxmox.com/en/downloads
+2. Téléchargez la dernière version de l'ISO de Proxmox VE.
+
+## Création d'une clé USB amorçable
+
+1. Insérez la clé USB dans l'ordinateur.
+2. Utilisez un logiciel tel que [Rufus](https://rufus.ie/) ou [Etcher](https://www.balena.io/etcher/) pour créer une clé USB bootable à partir de l'ISO de Proxmox VE que vous avez téléchargée.
+
+## Configuration du BIOS du serveur
+
+1. Allumez le serveur HP ProLiant DL360 G6 et appuyez sur la touche `F9` pendant le démarrage pour accéder au BIOS.
+2. Allez dans "System Options" > "Processor Options" > "Intel(R) Virtualization Technology" et assurez-vous que cette option est activée.
+3. Revenez au menu principal du BIOS et accédez à "Boot Options" > "Boot Order" > "USB Boot" pour définir la clé USB comme périphérique de démarrage principal.
+4. Sauvegardez les modifications et quittez le BIOS.
+
+## Installation de Proxmox VE
+
+1. Insérez la clé USB bootable dans le serveur HP ProLiant DL360 G6.
+2. Redémarrez le serveur et démarrez à partir de la clé USB.
+3. Suivez les instructions à l'écran pour installer Proxmox VE sur le disque dur du serveur.
+
+## Configuration initiale de Proxmox VE
+
+1. Une fois l'installation terminée, retirez la clé USB et redémarrez le serveur.
+2. Notez l'adresse IP indiquée à l'écran après le démarrage de Proxmox VE.
+3. À partir d'un autre ordinateur, ouvrez un navigateur Web et accédez à l'adresse IP de Proxmox.
+4. Connectez-vous à l'interface Web de Proxmox VE en utilisant les identifiants par défaut (utilisateur : `root`, mot de passe : le mot de passe que vous avez défini pendant l'installation).
+5. Configurez votre réseau selon vos besoins, par exemple en créant des ponts réseau ou en modifiant les paramètres IP.
+6. Mettez à jour Proxmox VE en exécutant les commandes suivantes dans la console Web ou via SSH :
+`apt-get update` & `apt-get upgrade`
+7. Redémarrez le serveur si nécessaire pour appliquer les mises à jour.
+8. Configurez les certificats SSL pour sécuriser l'accès Web. Vous pouvez utiliser des certificats auto-signés ou en obtenir gratuitement via Let's Encrypt.
+9. Vous pouvez maintenant commencer à utiliser Proxmox VE pour créer et gérer des machines virtuelles et des conteneurs.
+
 
 
 # Installation plateforme de Ticketing
