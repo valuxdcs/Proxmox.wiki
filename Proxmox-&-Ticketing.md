@@ -82,11 +82,11 @@
 
 `sudo mysql_secure_installation`
 
-Installation de Apache web server:
+5. Installation de Apache web server:
 `sudo apt install apache2`
 `sudo a2enmod headers`
 
-Adding Elasticsearch repository:
+6. Ajout d'un dépôt Elasticsearch :
 `wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -`
 
 `echo "deb https://artifacts.elastic.co/packages/oss-7.x/apt stable main" | sudo tee  /etc/apt/sources.list.d/elastic-7.x.list`
@@ -95,7 +95,7 @@ Adding Elasticsearch repository:
 
 `sudo apt upgrade -y`
 
-Installation de Zammad:
+7. Installation de Zammad:
 `wget -qO- https://dl.packager.io/srv/zammad/zammad/key | sudo apt-key add -`
  
 Ubuntu 20.04:
@@ -115,16 +115,16 @@ Définir l'adresse du serveur Elasticsearch :
 `sudo zammad run rails r "Setting.set('es_url', 'http://localhost:9200')"`
 
 Construire l'index de recherche :
- `sudo zammad run rake searchindex:rebuild`
+`sudo zammad run rake searchindex:rebuild`
 
 Désactiver l'hôte virtuel par défaut d'Apache :
- `sudo a2dissite 000-default.conf`
+`sudo a2dissite 000-default.conf`
 
 Redémarrer apache2 web server :
- `sudo systemctl restart apache2`
+`sudo systemctl restart apache2`
 
 Vérification si le service est démarré :
- `systemctl status apache2`
+`systemctl status apache2`
 
 6. Configuration initiale de Zammad
 Ouvrez votre navigateur et accédez à l'URL de votre serveur Zammad (par exemple, https://your-domain.com). Suivez les instructions de configuration initiale pour configurer Zammad selon vos besoins.
