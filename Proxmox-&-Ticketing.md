@@ -62,7 +62,7 @@
 1. Mise à jour du serveur :<br>
 `sudo apt update && apt upgrade -y`
 
-2. Installation des dépendances :
+2. Installation des dépendances :<br>
 `sudo apt install wget apt-transport-https gnupg2 libimlib2 libimlib2-dev`<br>
 
 3. Pour que Zammad fonctionne correctement, votre système doit utiliser les paramètres locaux corrects :<br>
@@ -74,12 +74,9 @@
 `sudo apt install mariadb-server mariadb-client -y`<br>
 `sudo apt install -y software-properties-common`<br>
 `sudo apt-key adv --fetch-keys 'https://mariadb.org/mariadb_release_signing_key.asc'`
-
 `sudo add-apt-repository 'deb [arch=amd64,arm64,ppc64el] 'https://mariadb.mirror.liquidtelecom.com/repo/10.6/ubuntu focal main'`<br>
-
 `sudo apt update && sudo apt install -y mariadb-server mariadb-client`<br>
 `mariadb --version`<br>
-
 `sudo mysql_secure_installation`
 
 5. Installation de Apache web server:<br>
@@ -88,11 +85,8 @@
 
 6. Ajout d'un dépôt Elasticsearch :<br>
 `wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -`<br>
-
 `echo "deb https://artifacts.elastic.co/packages/oss-7.x/apt stable main" | sudo tee  /etc/apt/sources.list.d/elastic-7.x.list`<br>
-
 `sudo apt update`<br>
-
 `sudo apt upgrade -y`<br>
 
 7. Installation de Zammad:<br>
@@ -101,10 +95,8 @@
 Ubuntu 20.04:<br>
 
 `echo "deb https://dl.packager.io/srv/deb/zammad/zammad/stable/ubuntu 20.04 main" | sudo tee /etc/apt/sources.list.d/zammad.list`<br>
-
 `sudo apt update`<br>
 `sudo apt install zammad`<br>
-
 `sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install ingest-attachment`<br>
 
 Démarrer Zammad:<br>
