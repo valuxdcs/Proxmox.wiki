@@ -59,71 +59,71 @@
 2. Un nom de domaine pointant vers l'adresse IP de votre serveur.
 
 ## Étapes d'installation
-1. Mise à jour du serveur :
+1. Mise à jour du serveur :<br>
 `sudo apt update && apt upgrade -y`
 
 2. Installation des dépendances :
-`sudo apt install wget apt-transport-https gnupg2 libimlib2 libimlib2-dev`
+`sudo apt install wget apt-transport-https gnupg2 libimlib2 libimlib2-dev`<br>
 
-3. Pour que Zammad fonctionne correctement, votre système doit utiliser les paramètres locaux corrects :
- `sudo apt install locales`
- `sudo locale-gen en_US.UTF-8`
+3. Pour que Zammad fonctionne correctement, votre système doit utiliser les paramètres locaux corrects :<br>
+ `sudo apt install locales`<br>
+ `sudo locale-gen en_US.UTF-8`<br>
  `echo "LANG=en_US.UTF-8" | sudo tee /etc/default/locale`
 
-4. Installation de la base de données:
-`sudo apt install mariadb-server mariadb-client -y`
-`sudo apt install -y software-properties-common`
+4. Installation de la base de données:<br>
+`sudo apt install mariadb-server mariadb-client -y`<br>
+`sudo apt install -y software-properties-common`<br>
 `sudo apt-key adv --fetch-keys 'https://mariadb.org/mariadb_release_signing_key.asc'`
 
-`sudo add-apt-repository 'deb [arch=amd64,arm64,ppc64el] 'https://mariadb.mirror.liquidtelecom.com/repo/10.6/ubuntu focal main'`
+`sudo add-apt-repository 'deb [arch=amd64,arm64,ppc64el] 'https://mariadb.mirror.liquidtelecom.com/repo/10.6/ubuntu focal main'`<br>
 
-`sudo apt update && sudo apt install -y mariadb-server mariadb-client`
-`mariadb --version`
+`sudo apt update && sudo apt install -y mariadb-server mariadb-client`<br>
+`mariadb --version`<br>
 
 `sudo mysql_secure_installation`
 
-5. Installation de Apache web server:
-`sudo apt install apache2`
+5. Installation de Apache web server:<br>
+`sudo apt install apache2`<br>
 `sudo a2enmod headers`
 
-6. Ajout d'un dépôt Elasticsearch :
-`wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -`
+6. Ajout d'un dépôt Elasticsearch :<br>
+`wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -`<br>
 
-`echo "deb https://artifacts.elastic.co/packages/oss-7.x/apt stable main" | sudo tee  /etc/apt/sources.list.d/elastic-7.x.list`
+`echo "deb https://artifacts.elastic.co/packages/oss-7.x/apt stable main" | sudo tee  /etc/apt/sources.list.d/elastic-7.x.list`<br>
 
-`sudo apt update`
+`sudo apt update`<br>
 
-`sudo apt upgrade -y`
+`sudo apt upgrade -y`<br>
 
-7. Installation de Zammad:
+7. Installation de Zammad:<br>
 `wget -qO- https://dl.packager.io/srv/zammad/zammad/key | sudo apt-key add -`
  
-Ubuntu 20.04:
+Ubuntu 20.04:<br>
 
-`echo "deb https://dl.packager.io/srv/deb/zammad/zammad/stable/ubuntu 20.04 main" | sudo tee /etc/apt/sources.list.d/zammad.list`
+`echo "deb https://dl.packager.io/srv/deb/zammad/zammad/stable/ubuntu 20.04 main" | sudo tee /etc/apt/sources.list.d/zammad.list`<br>
 
-`sudo apt update`
-`sudo apt install zammad`
+`sudo apt update`<br>
+`sudo apt install zammad`<br>
 
-`sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install ingest-attachment`
+`sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install ingest-attachment`<br>
 
-Démarrer Zammad:
-`sudo systemctl start zammad`
+Démarrer Zammad:<br>
+`sudo systemctl start zammad`<br>
 `sudo systemctl enable zammad`
 
-Définir l'adresse du serveur Elasticsearch :
+Définir l'adresse du serveur Elasticsearch :<br>
 `sudo zammad run rails r "Setting.set('es_url', 'http://localhost:9200')"`
 
-Construire l'index de recherche :
+Construire l'index de recherche :<br>
 `sudo zammad run rake searchindex:rebuild`
 
-Désactiver l'hôte virtuel par défaut d'Apache :
+Désactiver l'hôte virtuel par défaut d'Apache :<br>
 `sudo a2dissite 000-default.conf`
 
-Redémarrer apache2 web server :
+Redémarrer apache2 web server :<br>
 `sudo systemctl restart apache2`
 
-Vérification si le service est démarré :
+Vérification si le service est démarré :<br>
 `systemctl status apache2`
 
 6. Configuration initiale de Zammad
