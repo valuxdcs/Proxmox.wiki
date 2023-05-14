@@ -59,33 +59,72 @@
 2. Un nom de domaine pointant vers l'adresse IP de votre serveur.
 
 ## Étapes d'installation
-1. Mise à jour du système
-Mettez à jour votre système avec les derniers paquets et correctifs de sécurité en exécutant les commandes suivantes :<br>
+1. Mise à jour du serveur :
+`sudo apt update && apt upgrade -y`
+
+2. Installation des dépendances :
+`sudo apt install wget apt-transport-https gnupg2 libimlib2 libimlib2-dev`
+
+3. Pour que Zammad fonctionne correctement, votre système doit utiliser les paramètres locaux corrects :
+ `sudo apt install locales`
+ `sudo locale-gen en_US.UTF-8`
+ `echo "LANG=en_US.UTF-8" | sudo tee /etc/default/locale`
+
+4. Installation de la base de données:
+`sudo apt install mariadb-server mariadb-client -y`
+`sudo apt install -y software-properties-common`
+`sudo apt-key adv --fetch-keys 'https://mariadb.org/mariadb_release_signing_key.asc'`
+
+`sudo add-apt-repository 'deb [arch=amd64,arm64,ppc64el] 'https://mariadb.mirror.liquidtelecom.com/repo/10.6/ubuntu focal main'`
+
+`sudo apt update && sudo apt install -y mariadb-server mariadb-client`
+`mariadb --version`
+
+`sudo mysql_secure_installation`
+
+Installation de Apache web server:
+`sudo apt install apache2`
+`sudo a2enmod headers`
+
+Adding Elasticsearch repository:
+`wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -`
+
+`echo "deb https://artifacts.elastic.co/packages/oss-7.x/apt stable main" | sudo tee  /etc/apt/sources.list.d/elastic-7.x.list`
+
 `sudo apt update`
-`sudo apt upgrade`
 
-2. Installation des dépendances
-Zammad nécessite certains paquets pour fonctionner correctement. Installez les dépendances requises en exécutant la commande suivante :<br>
-`sudo apt install wget apt-transport-https`
+`sudo apt upgrade -y`
 
-3. Importation de la clé GPG et ajout du dépôt Zammad
-Pour installer Zammad, vous devez d'abord importer la clé GPG du dépôt Zammad et ajouter le dépôt Zammad à votre système. Exécutez les commandes suivantes pour effectuer ces opérations :<br>
+Installation de Zammad:
 `wget -qO- https://dl.packager.io/srv/zammad/zammad/key | sudo apt-key add -`
-`sudo wget -O /etc/apt/sources.list.d/zammad.list https://dl.packager.io/srv/zammad/zammad/stable/installer/ubuntu/20.04.repo`
+ 
+Ubuntu 20.04:
 
-4. Installation de Zammad
-Mettez à jour la liste des paquets et installez Zammad en exécutant les commandes suivantes :<br>
+`echo "deb https://dl.packager.io/srv/deb/zammad/zammad/stable/ubuntu 20.04 main" | sudo tee /etc/apt/sources.list.d/zammad.list`
+
 `sudo apt update`
 `sudo apt install zammad`
 
-5. Configuration de Nginx
-Zammad utilise Nginx comme serveur Web. Vous devez configurer Nginx pour utiliser votre nom de domaine. Éditez le fichier de configuration Nginx pour Zammad :<br>
-`sudo nano /etc/nginx/sites-enabled/zammad.conf`
+`sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install ingest-attachment`
 
-Remplacez server_name _; par server_name your-domain.com;, où your-domain.com est le nom de domaine que vous avez configuré pour pointer vers votre serveur.
+Démarrer Zammad:
+`sudo systemctl start zammad`
+`sudo systemctl enable zammad`
 
-Redémarrez Nginx pour appliquer les modifications :<br>
-`sudo systemctl restart nginx`
+Définir l'adresse du serveur Elasticsearch :
+`sudo zammad run rails r "Setting.set('es_url', 'http://localhost:9200')"`
+
+Construire l'index de recherche :
+ `sudo zammad run rake searchindex:rebuild`
+
+Désactiver l'hôte virtuel par défaut d'Apache :
+ `sudo a2dissite 000-default.conf`
+
+Redémarrer apache2 web server :
+ `sudo systemctl restart apache2`
+
+Vérification si le service est démarré :
+ `systemctl status apache2`
 
 6. Configuration initiale de Zammad
 Ouvrez votre navigateur et accédez à l'URL de votre serveur Zammad (par exemple, https://your-domain.com). Suivez les instructions de configuration initiale pour configurer Zammad selon vos besoins.
