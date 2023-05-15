@@ -2,7 +2,7 @@
 
 ## Objectifs
 - Mettre en place une infrastructure Proxmox pour la gestion des machines virtuelles (VM)
-- Permettre aux utilisateurs de créer et gérer des VM avec des droits limités
+- Permettre aux utilisateurs de créer un ticket pour demander la création d'une VM via Zammad
 - Assurer la sauvegarde des VM créées par les utilisateurs
 
 ## Infrastructure
@@ -13,8 +13,8 @@
 - Système d'exploitation: Proxmox VE (dernière version stable)
 
 ### Stockage pour les sauvegardes
-- NAS ou serveur de stockage dédié
-- Capacité minimale de stockage: 2 To
+- NAS ou serveur de stockage dédié ou VM pour la sauvegarde
+- Capacité minimale de stockage: 500 Go
 - Support des protocoles NFS, SMB/CIFS ou iSCSI pour les sauvegardes
     
 
@@ -22,7 +22,6 @@
 ### Création et configuration des comptes utilisateurs
 - Création de groupes avec droits limités pour la gestion des VM
 - Attribution de ces groupes aux comptes utilisateurs
-- Limitation de l'accès aux ressources (CPU, RAM, stockage) pour chaque utilisateur ou groupe
     
 ### Configuration de la sauvegarde des VM
 - Connexion et configuration du stockage pour les sauvegardes
@@ -30,7 +29,7 @@
 - Configuration des options de sauvegarde : mode de compression, chiffrement, etc.
     
 ### Configuration réseau
-- Configuration des interfaces réseau du serveur Proxmox
+- Configuration des interfaces réseau du serveur Proxmox (lan 1: 192.168.1.x lan 2: 192.168.100.x)
 - Configuration des VLAN et des réseaux virtuels pour les VM
     
 ## Documentation et formation
@@ -41,24 +40,20 @@
     
 ### Documentation pour les utilisateurs
 - Présentation de l'interface Proxmox
-- Création, gestion et utilisation des VM
+- Gestion et utilisation des VM
 - Procédures pour la demande de restauration d'une VM en cas de besoin
     
 ## Livrables
 - Infrastructure Proxmox installée et configurée
 - Comptes utilisateurs et groupes configurés avec droits limités pour la gestion des VM
+- Système de ticketing (Zammad)
 - Système de sauvegarde des VM en place et opérationnel
 
 ## Tests et validation
 ### Tests de performance
 - Vérification du bon fonctionnement de l'infrastructure Proxmox et des ressources allouées
-- Tests de charge pour simuler plusieurs utilisateurs créant et utilisant des VM simultanément
+- Tests de charge pour simuler plusieurs utilisateurs utilisant des VM simultanément
 - Tests de montée en charge pour évaluer la capacité d'expansion de l'infrastructure
-
-### Tests de sécurité
-- Vérification de la sécurité des comptes utilisateurs et des groupes
-- Tests d'intrusion pour évaluer la robustesse de l'infrastructure face aux attaques potentielles
-- Mise en place d'un pare-feu et vérification de sa configuration
 
 ### Tests de sauvegarde et de restauration
 - Vérification du bon fonctionnement des sauvegardes planifiées pour les VM
@@ -78,16 +73,16 @@
 
 ## Calendrier et budget
 ### Calendrier
-- Phase de planification et de conception : X semaines
-- Phase d'installation et de configuration : X semaines
-- Phase de tests et de validation : X semaines
-- Phase de documentation et de formation : X semaines
+- Phase de planification et de conception : 1 semaines
+- Phase d'installation et de configuration : 6 semaines
+- Phase de tests et de validation : 1 semaines
+- Phase de documentation et de formation : 1 semaines
 
 ### Budget
-- Coût du matériel (serveur Proxmox, stockage pour les sauvegardes) : X euros
-- Coût des licences et des logiciels (Proxmox VE, outils de sauvegarde) : X euros
-- Coût des ressources humaines (administrateurs, techniciens, formateurs) : X euros
-- Coût de maintenance et de support : X euros par an
+- Coût du matériel (serveur Proxmox, stockage pour les sauvegardes) : 0 euros (récupération de matériel)
+- Coût des licences et des logiciels (Proxmox VE, outils de sauvegarde) : 0 euros (open-source)
+- Coût des ressources humaines (administrateurs, techniciens, formateurs) : 0 euros (étudiants Ynov Sophia)
+- Coût de maintenance et de support : 0 euros par an (maintenance et support par les étudiants)
 
 ## Risques et mitigation
 ### Risques techniques
@@ -103,7 +98,6 @@
 - Erreurs humaines pouvant compromettre la sécurité
 
 ### Solutions de mitigation des risques liés à la sécurité
-- Mettre en place des mécanismes de sécurité robustes (pare-feu, authentification à deux facteurs, chiffrement des données, etc.)
 - Assurer une veille sur les vulnérabilités et appliquer rapidement les correctifs nécessaires
 - Sensibiliser et former les utilisateurs et les administrateurs aux bonnes pratiques de sécurité
 
