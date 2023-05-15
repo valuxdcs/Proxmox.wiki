@@ -52,6 +52,36 @@
 9. Vous pouvez maintenant commencer à utiliser Proxmox VE pour créer et gérer des machines virtuelles et des conteneurs.
 
 
+# Configuration d'une sauvegarde automatique dans Proxmox VE
+
+Ce guide explique comment configurer une sauvegarde automatique dans Proxmox VE pour exécuter une sauvegarde tous les lundis à 2h du matin.
+
+## Table des matières
+
+- [Se connecter à Proxmox VE](#se-connecter-à-proxmox-ve)
+- [Créer une nouvelle tâche de sauvegarde](#créer-une-nouvelle-tâche-de-sauvegarde)
+- [Configurer le calendrier de sauvegarde](#configurer-le-calendrier-de-sauvegarde)
+
+## Se connecter à Proxmox VE
+
+1. Ouvrez un navigateur Web et accédez à l'adresse IP de votre serveur Proxmox VE.
+2. Connectez-vous avec vos identifiants d'administrateur.
+
+## Créer une nouvelle tâche de sauvegarde
+
+1. Dans l'interface Web de Proxmox VE, cliquez sur "Datacenter" dans l'arborescence de gauche.
+2. Sélectionnez l'onglet "Backup" en haut de la fenêtre.
+3. Cliquez sur le bouton "Add" pour créer une nouvelle tâche de sauvegarde.
+4. Dans la fenêtre "Add Backup Job", sélectionnez le nœud et le stockage de sauvegarde.
+5. Sélectionnez les VMs que vous souhaitez sauvegarder dans la section "VMs".
+
+## Configurer le calendrier de sauvegarde
+
+1. Dans la section "Options" de la fenêtre "Add Backup Job", définissez le mode de sauvegarde, le niveau de compression et d'autres options selon vos besoins.
+2. Dans la section "Schedule", définissez le calendrier de sauvegarde. Pour une sauvegarde tous les lundis à 2h du matin, entrez `2` dans le champ "Hour", `0` dans le champ "Minute", et sélectionnez "Mon" dans le champ "Day of week".
+3. Cliquez sur "Create" pour créer la tâche de sauvegarde.
+4. La nouvelle tâche de sauvegarde apparaîtra dans la liste des tâches de sauvegarde. Elle sera exécutée automatiquement tous les lundis à 2h du matin.
+
 
 # Installation plateforme de Ticketing Zammad
 ## Prérequis
