@@ -1,54 +1,71 @@
 # Guide d'utilisation de Proxmox VE pour les utilisateurs
 
-Ce guide offre une introduction simple et concise à l'utilisation de Proxmox VE pour les utilisateurs. Il couvre les bases de la création et de la gestion de machines virtuelles (VM) et de conteneurs.
+Ce guide est destiné aux utilisateurs de Proxmox VE qui ont **uniquement** les droits d'utiliser des VMs qui leur sont attribuées.
 
 ## Table des matières
 
 - [Se connecter à Proxmox VE](#se-connecter-à-proxmox-ve)
-- [Créer une machine virtuelle](#créer-une-machine-virtuelle)
-- [Gérer les machines virtuelles](#gérer-les-machines-virtuelles)
-- [Créer un conteneur](#créer-un-conteneur)
-- [Gérer les conteneurs](#gérer-les-conteneurs)
-- [Surveiller l'état des VM et des conteneurs](#surveiller-létat-des-vm-et-des-conteneurs)
+- [Navigation dans l'interface utilisateur](#navigation-dans-linterface-utilisateur)
+- [Gestion des VMs attribuées](#gestion-des-vms-attribuées)
 
 ## Se connecter à Proxmox VE
 
-1. Ouvrez un navigateur Web et accédez à l'adresse IP de votre serveur Proxmox VE (fournie par votre administrateur).
-2. Connectez-vous avec vos identifiants d'utilisateur.
+1. Ouvrez un navigateur Web et accédez à l'adresse IP de votre serveur Proxmox VE.
+2. Connectez-vous avec vos identifiants.
 
-## Créer une machine virtuelle
+## Navigation dans l'interface utilisateur
 
-1. Dans l'interface Web de Proxmox VE, cliquez sur le bouton "Create VM" dans le coin supérieur droit.
-2. Suivez l'assistant de création de VM pour configurer les paramètres de la machine virtuelle, tels que le système d'exploitation, la mémoire, le stockage et le réseau.
-3. Cliquez sur "Finish" pour créer la machine virtuelle.
+L'interface utilisateur de Proxmox VE est divisée en plusieurs sections :
 
-## Gérer les machines virtuelles
+- **Arborescence de gauche** : Affiche une hiérarchie de votre environnement Proxmox VE, y compris le datacenter, les clusters, les nœuds, les pools de stockage, et les VMs.
+- **Volet central** : Affiche des détails sur l'élément sélectionné dans l'arborescence de gauche.
+- **Volet de droite** : Affiche des informations supplémentaires, comme les graphiques de performance, en fonction de l'élément sélectionné dans l'arborescence de gauche.
 
-1. Dans l'interface Web de Proxmox VE, sélectionnez une VM dans l'arborescence de gauche.
-2. Utilisez les boutons de la barre d'outils pour démarrer, arrêter, redémarrer ou suspendre la VM.
-3. Accédez à l'onglet "Console" pour interagir directement avec la VM via la console.
-4. Modifiez les paramètres de la VM en utilisant l'onglet "Options" et en sélectionnant les options souhaitées.
+## Gestion des VMs attribuées
 
-## Créer un conteneur
+En tant qu'utilisateur de VM, vous pouvez exécuter les actions suivantes sur vos VMs attribuées :
 
-1. Dans l'interface Web de Proxmox VE, cliquez sur le bouton "Create CT" dans le coin supérieur droit.
-2. Suivez l'assistant de création de conteneur pour configurer les paramètres du conteneur, tels que le modèle, la mémoire, le stockage et le réseau.
-3. Cliquez sur "Finish" pour créer le conteneur.
+1. **Démarrer une VM** : Sélectionnez la VM dans l'arborescence de gauche, puis cliquez sur le bouton "Start" dans le volet central.
+2. **Arrêter une VM** : Sélectionnez la VM, puis cliquez sur le bouton "Shutdown". Si la VM ne s'arrête pas correctement, vous pouvez forcer l'arrêt en cliquant sur le bouton "Stop".
+3. **Consulter l'état d'une VM** : Sélectionnez la VM pour voir son état dans le volet central. Vous pouvez également consulter les graphiques de performance dans le volet de droite.
+4. **Accéder à la console d'une VM** : Sélectionnez la VM, puis cliquez sur le bouton "Console" pour accéder à l'interface de la VM.
 
-## Gérer les conteneurs
 
-1. Dans l'interface Web de Proxmox VE, sélectionnez un conteneur dans l'arborescence de gauche.
-2. Utilisez les boutons de la barre d'outils pour démarrer, arrêter, redémarrer ou suspendre le conteneur.
-3. Accédez à l'onglet "Console" pour interagir directement avec le conteneur via la console.
-4. Modifiez les paramètres du conteneur en utilisant l'onglet "Options" et en sélectionnant les options souhaitées.
+# Guide administrateur Proxmox VE
 
-## Surveiller l'état des VM et des conteneurs
+Ce guide est destiné aux administrateurs de Proxmox VE. Il explique comment naviguer dans l'interface et utiliser les privilèges d'administration.
 
-1. Dans l'interface Web de Proxmox VE, sélectionnez une VM ou un conteneur dans l'arborescence de gauche.
-2. Accédez à l'onglet "Summary" pour consulter les informations générales et l'état actuel de la VM ou du conteneur.
-3. Surveillez les ressources utilisées par la VM ou le conteneur, telles que la CPU, la mémoire et le réseau, en accédant à l'onglet "Monitor".
-4. Vérifiez l'état des tâches en cours et les messages d'erreur éventuels dans l'onglet "Task History".
-5. Accédez à l'onglet "Logs" pour consulter les journaux d'événements associés à la VM ou au conteneur.
+## Table des matières
+
+- [Se connecter à Proxmox VE](#se-connecter-à-proxmox-ve)
+- [Navigation dans l'interface utilisateur](#navigation-dans-linterface-utilisateur)
+- [Administration des VMs](#administration-des-vms)
+- [Gestion des utilisateurs](#gestion-des-utilisateurs)
+
+## Se connecter à Proxmox VE
+
+1. Ouvrez un navigateur Web et accédez à l'adresse IP de votre serveur Proxmox VE.
+2. Connectez-vous avec vos identifiants d'administrateur.
+
+## Navigation dans l'interface utilisateur
+
+L'interface utilisateur de Proxmox VE est divisée en plusieurs sections :
+
+- **Arborescence de gauche** : Affiche une hiérarchie de votre environnement Proxmox VE, y compris le datacenter, les clusters, les nœuds, les pools de stockage, et les VMs.
+- **Volet central** : Affiche des détails sur l'élément sélectionné dans l'arborescence de gauche.
+- **Volet de droite** : Affiche des informations supplémentaires, comme les graphiques de performance, en fonction de l'élément sélectionné dans l'arborescence de gauche.
+
+## Administration des VMs
+
+En tant qu'administrateur, vous pouvez effectuer toutes les opérations liées aux VMs, y compris leur création, modification, suppression, démarrage, arrêt, et accès à la console.
+
+Pour créer une nouvelle VM, cliquez sur le bouton "Create VM" et suivez les étapes de l'assistant de création de VM.
+
+## Gestion des utilisateurs
+
+En tant qu'administrateur, vous pouvez gérer les utilisateurs de Proxmox VE. Cela comprend l'ajout de nouveaux utilisateurs, la modification des utilisateurs existants, la définition des droits d'accès des utilisateurs, et la suppression des utilisateurs.
+
+Pour gérer les utilisateurs, cliquez sur "Datacenter" dans l'arborescence de gauche, puis sélectionnez l'onglet "Users". Vous pouvez ajouter un nouvel utilisateur en cliquant sur le bouton "Add", modifier un utilisateur existant en le sélectionnant et en cliquant sur le bouton "Edit", ou supprimer un utilisateur en le sélectionnant et en cliquant sur le bouton "Remove".
 
 
 # Création d'un ticket
