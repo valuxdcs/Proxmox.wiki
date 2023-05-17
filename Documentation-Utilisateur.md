@@ -100,15 +100,15 @@ Pour créer un ticket de création de VM, suivez ces étapes :
 2. Remplissez les champs nécessaires, y compris l'objet et la description du ticket.
 3. Dans la description du ticket, spécifiez la configuration souhaitée pour votre VM, comme dans l'exemple ci-dessous :
 
-```text
 Bonjour,
 
 Je souhaiterais la configuration suivante pour ma VM :
-Système d'exploitation souhaité : Windows Server 2019
-Nombre de CPU : 2 CPU
-Nombre de Go de RAM : 8Go
+**Système d'exploitation souhaité :** Windows Server 2019
+**Nombre de CPU :** 2 CPU
+**Nombre de Go de RAM :** 8Go
 
-Je vous remercie.```text
+Je vous remercie.
+
 
 4. Cliquez sur "Soumettre" pour créer le ticket. Un administrateur examinera votre demande et vous contactera avec plus d'informations.
 
