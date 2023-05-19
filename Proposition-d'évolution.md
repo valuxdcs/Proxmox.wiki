@@ -10,4 +10,4 @@ Au fur et à mesure du développement et de la croissance de notre infrastructur
 
 - **Connexion via SSO** : Enfin, la mise en place d'une connexion via Single Sign-On (SSO) pourrait simplifier l'expérience utilisateur en permettant aux utilisateurs de se connecter à plusieurs applications ou services avec un seul jeu de credentials. Cela réduirait également la charge administrative associée à la gestion des comptes d'utilisateur et augmenterait la sécurité en centralisant l'authentification.
 
-Ces évolutions, bien que non triviales, pourraient grandement améliorer l'efficacité, la sécurité et l'évolutivité de notre infrastructure.
+Ces évolutions, pourraient grandement améliorer l'efficacité, la sécurité et l'évolutivité de notre infrastructure.
