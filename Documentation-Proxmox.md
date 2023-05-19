@@ -13,6 +13,27 @@ Ce guide est destiné aux utilisateurs de Proxmox VE qui ont **uniquement** les 
 1. Ouvrez un navigateur Web et accédez à l'adresse IP de votre serveur Proxmox VE.
 2. Connectez-vous avec vos identifiants.
 
+# Activation de l'authentification à deux facteurs (2FA) sur Proxmox
+
+L'authentification à deux facteurs (2FA) ajoute une couche supplémentaire de sécurité à votre compte Proxmox en nécessitant non seulement un mot de passe, mais aussi un code de vérification unique à chaque connexion. Ce guide vous montrera comment activer l'authentification 2FA via TOTP (Time-Based One-Time Password) sur Proxmox.
+
+## Étapes pour activer l'authentification à deux facteurs (2FA) sur Proxmox
+
+1. **Connexion à l'interface Proxmox** : Connectez-vous à l'interface de Proxmox en utilisant vos identifiants actuels.
+
+2. **Accédez à la gestion des utilisateurs** : Dans le menu de gauche, naviguez jusqu'à `Datacenter > Two Factor`. 
+
+3. **Ajout du 2FA** : Cliquez sur `Add`, dans le menu déroulant cliquez sur TOTP.
+
+4. **Configuration de TOTP** : Un code QR et une clé secrète seront générés. Utilisez une application d'authentification TOTP (comme Google Authenticator ou Authy) sur votre smartphone pour scanner le code QR ou entrez la clé secrète manuellement.
+
+5. **Validation de l'authentification à deux facteurs** : Entrez le code de vérification affiché sur votre application d'authentification dans le champ `TOTP Code` et cliquez sur `OK` pour activer l'authentification à deux facteurs.
+
+A partir de maintenant, chaque fois que vous vous connecterez à Proxmox, en plus de votre mot de passe, vous devrez également entrer le code de vérification généré par votre application d'authentification TOTP.
+
+**Note** : Gardez votre clé secrète en lieu sûr. Si vous perdez l'accès à votre application d'authentification, vous aurez besoin de cette clé pour restaurer l'accès à votre compte.
+
+
 ## Navigation dans l'interface utilisateur
 
 L'interface utilisateur de Proxmox VE est divisée en plusieurs sections :
