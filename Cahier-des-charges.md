@@ -60,17 +60,6 @@
 - Tests de restauration de VM à partir des sauvegardes réalisées
 - Tests de restauration en cas de défaillance du serveur Proxmox
 
-## Maintenance et support
-### Mise en place d'un plan de maintenance
-- Mises à jour régulières du serveur Proxmox et des VM
-- Contrôle périodique de l'état des sauvegardes et du stockage
-- Surveillance de la performance et de la disponibilité de l'infrastructure
-
-### Support technique
-- Mise en place d'un point de contact pour les demandes d'assistance des utilisateurs
-- Formation des techniciens pour assurer le support et la maintenance de l'infrastructure Proxmox
-- Établissement d'un accord de niveau de service (SLA) pour les temps de réponse et de résolution des incidents
-
 ## Calendrier et budget
 ### Calendrier
 - Phase de planification et de conception : 1 semaines
@@ -83,6 +72,17 @@
 - Coût des licences et des logiciels (Proxmox VE, outils de sauvegarde) : 0 euros (open-source)
 - Coût des ressources humaines (administrateurs, techniciens, formateurs) : 0 euros (étudiants Ynov Sophia)
 - Coût de maintenance et de support : 0 euros par an (maintenance et support par les étudiants)
+
+## Maintenance et support
+### Mise en place d'un plan de maintenance
+- Mises à jour régulières du serveur Proxmox et des VM
+- Contrôle périodique de l'état des sauvegardes et du stockage
+- Surveillance de la performance et de la disponibilité de l'infrastructure
+
+### Support technique
+- Mise en place d'un point de contact pour les demandes d'assistance des utilisateurs
+- Formation des techniciens pour assurer le support et la maintenance de l'infrastructure Proxmox
+- Établissement d'un accord de niveau de service (SLA) pour les temps de réponse et de résolution des incidents
 
 ## Risques et mitigation
 ### Risques techniques
