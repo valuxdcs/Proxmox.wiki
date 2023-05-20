@@ -1,5 +1,3 @@
-# État de l'art de notre infrastructure Proxmox
-
 Voici un aperçu de l'état actuel de notre infrastructure Proxmox :
 
 - **Cahier des charges** : Un cahier des charges complet a été rédigé et approuvé. Il sert de guide pour le développement et la maintenance de notre infrastructure.
