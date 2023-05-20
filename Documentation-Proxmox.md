@@ -82,6 +82,36 @@ En tant qu'administrateur, vous pouvez effectuer toutes les opérations liées a
 
 Pour créer une nouvelle VM, cliquez sur le bouton "Create VM" et suivez les étapes de l'assistant de création de VM.
 
+# Création manuelle d'une sauvegarde et restauration d'une VM dans Proxmox
+
+## Création d'une sauvegarde manuelle
+
+Bien qu'une sauvegarde hebdomadaire soit programmée, vous pouvez créer une sauvegarde manuelle à tout moment. Suivez les étapes ci-dessous :
+
+1. **Accéder à l'interface Proxmox** : Connectez-vous à l'interface Proxmox à l'aide de vos identifiants.
+
+2. **Sélectionner la VM** : Dans le volet de gauche, sélectionnez le nœud du serveur, puis cliquez sur la VM que vous souhaitez sauvegarder.
+
+3. **Démarrer la sauvegarde** : Cliquez sur l'onglet `Backup` dans le volet de droite, puis cliquez sur `Backup Now`. 
+
+4. **Configurer la sauvegarde** : Dans la fenêtre qui s'ouvre, sélectionnez le mode de sauvegarde, le stockage de sauvegarde, la compression et si vous souhaitez arrêter la VM pendant la sauvegarde. Cliquez ensuite sur `Backup`.
+
+La sauvegarde commencera et vous pourrez voir le statut de la sauvegarde dans le journal des tâches en bas de l'écran.
+
+## Restauration d'une VM à partir d'une sauvegarde
+
+Pour restaurer une VM à partir d'une sauvegarde, suivez les étapes ci-dessous :
+
+1. **Accéder à l'interface Proxmox** : Connectez-vous à l'interface Proxmox à l'aide de vos identifiants.
+
+2. **Sélectionner le stockage de sauvegarde** : Dans le volet de gauche, sélectionnez le nœud du serveur, puis cliquez sur la VM que vous souhaitez restaurer.
+
+3. **Restauration de la sauvegarde** : Cliquez sur l'onglet `Backup` dans le volet de droite, puis sélectionnez la sauvegarde que vous souhaitez restaurer et cliquez sur `Restore` dans le volet de droite.
+
+4. **Configurer la restauration** : Dans la fenêtre qui s'ouvre, sélectionnez si vous voulez démarrer la VM après la restauration. Cliquez ensuite sur `Restore`.
+
+La restauration commencera et vous pourrez voir le statut de la restauration dans le journal des tâches en bas de l'écran.
+
 ## Gestion des utilisateurs
 
 En tant qu'administrateur, vous pouvez gérer les utilisateurs de Proxmox VE. Cela comprend l'ajout de nouveaux utilisateurs, la modification des utilisateurs existants, la définition des droits d'accès des utilisateurs, et la suppression des utilisateurs.
