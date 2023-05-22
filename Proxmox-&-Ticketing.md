@@ -153,4 +153,31 @@ Ouvrez votre navigateur et accédez à l'URL de votre serveur Zammad (par exempl
 
 # Configuration Ticketing
 
+Après avoir installé Zammad, voici quelques étapes importantes à suivre pour configurer votre système :
+
+### 1. Utilisateurs et Rôles
+Créez et configurez vos utilisateurs et leurs rôles. Cela comprend les agents qui répondront aux tickets, les administrateurs qui géreront le système, et les clients qui soumettront les tickets. Chaque utilisateur peut se voir attribuer différents rôles et permissions.
+
+### 2. Groupes
+Configurez vos groupes pour organiser vos tickets et vos agents. Vous pouvez avoir des groupes distincts pour le support technique, le support client, etc.
+
+### 3. Canaux de Ticket
+Zammad peut recevoir des tickets via divers canaux, y compris email, chat en direct, téléphone, Twitter et Facebook. Assurez-vous de configurer ces canaux correctement.
+
+### 4. Déclencheurs
+Créez des déclencheurs pour automatiser certaines actions basées sur des conditions spécifiques. Par exemple, vous pouvez configurer une réponse automatique quand un nouveau ticket est créé.
+
+### 5. Vues
+Configurez les vues pour personnaliser l'affichage des tickets dans votre interface Zammad. Vous pourriez, par exemple, créer une vue pour tous les tickets non résolus, une autre pour les tickets récemment fermés, etc.
+
+### 6. SLAs (Service Level Agreements)
+Si vous avez des accords de niveau de service avec vos clients, vous pouvez les configurer dans Zammad pour surveiller leur respect.
+
+### 7. Intégrations
+Zammad peut être intégré à une variété d'autres systèmes, comme LDAP pour l'authentification, divers systèmes de CRM, et plus encore.
+
+### 8. Base de Connaissances
+Zammad offre la possibilité de mettre en place une base de connaissances. Cela peut aider les utilisateurs à résoudre eux-mêmes les problèmes courants.
+
+Notez que chaque organisation est unique, et vous devrez peut-être ajuster ces étapes en fonction de vos besoins spécifiques.
 
