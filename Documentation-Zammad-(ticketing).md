@@ -72,3 +72,21 @@ Pour créer un ticket de création de VM, suivez ces étapes :
 2. Les déclencheurs vous permettent de définir des actions automatiques en réponse à certaines conditions. Par exemple, vous pourriez vouloir envoyer un email automatique lorsque qu'un ticket est soumis ou mis à jour.
 
 Rappelez-vous, en tant qu'administrateur, il est important de garder vos systèmes à jour et de surveiller régulièrement les performances et l'activité de votre système Zammad.
+
+## Gestion des Tickets
+
+1. Pour accéder à la liste des tickets, cliquez sur "Overview" (Aperçu) dans la barre de navigation supérieure. 
+
+2. Vous y verrez une liste de tous les tickets. Vous pouvez filtrer ces tickets en fonction de divers paramètres tels que l'état, l'agent assigné, le groupe, etc.
+
+3. Pour voir les détails d'un ticket, cliquez simplement sur le ticket dans la liste. Vous pourrez voir l'historique du ticket, y compris tous les messages échangés.
+
+4. Pour répondre à un ticket, utilisez la boîte de texte en bas de la page du ticket. Vous pouvez taper votre réponse, joindre des fichiers, et même formater votre texte avec du Markdown.
+
+5. Une fois que vous avez répondu, vous pouvez changer l'état du ticket à l'aide du menu déroulant en haut de la page du ticket. Par exemple, vous pouvez le marquer comme "closed" (fermé) si le problème a été résolu.
+
+6. Si nécessaire, vous pouvez réassigner le ticket à un autre agent ou le transférer à un autre groupe en utilisant les options en haut de la page du ticket.
+
+7. Les tickets peuvent également être classés par priorité, ce qui peut être utile pour déterminer l'ordre dans lequel ils doivent être résolus.
+
+Gérer efficacement les tickets est essentiel pour assurer un bon support à vos utilisateurs. Assurez-vous de répondre rapidement aux tickets et de fournir des réponses utiles pour résoudre les problèmes des utilisateurs.
