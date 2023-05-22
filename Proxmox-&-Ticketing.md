@@ -170,13 +170,10 @@ Créez des déclencheurs pour automatiser certaines actions basées sur des cond
 ### 5. Vues
 Configurez les vues pour personnaliser l'affichage des tickets dans votre interface Zammad. Vous pourriez, par exemple, créer une vue pour tous les tickets non résolus, une autre pour les tickets récemment fermés, etc.
 
-### 6. SLAs (Service Level Agreements)
-Si vous avez des accords de niveau de service avec vos clients, vous pouvez les configurer dans Zammad pour surveiller leur respect.
-
-### 7. Intégrations
+### 6. Intégrations
 Zammad peut être intégré à une variété d'autres systèmes, comme LDAP pour l'authentification, divers systèmes de CRM, et plus encore.
 
-### 8. Base de Connaissances
+### 7. Base de Connaissances
 Zammad offre la possibilité de mettre en place une base de connaissances. Cela peut aider les utilisateurs à résoudre eux-mêmes les problèmes courants.
 
 Notez que chaque organisation est unique, et vous devrez peut-être ajuster ces étapes en fonction de vos besoins spécifiques.
