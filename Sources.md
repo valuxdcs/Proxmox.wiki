@@ -5,3 +5,4 @@
 - Configuration de Proxmox VE avec un NAS : https://www.serverlab.ca/tutorials/virtualization/how-to-configure-proxmox-ve-to-use-a-network-attached-storage-nas/
 - Zammad Documentation Administrateur officielle : https://admin-docs.zammad.org/en/latest/
 - Zammad Documentation Utilisateur officielle :https://user-docs.zammad.org/en/latest/
+- Zammad communauté : https://community.zammad.org/
